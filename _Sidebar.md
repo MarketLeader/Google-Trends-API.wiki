@@ -1,7 +1,7 @@
 ## Dokumentasi
 You are browsing our **wiki** :  
       
-[![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.com/)    
+[![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.github.io/)    
 ## Navigasi
 * [Home](https://github.com/MarketLeader)
 * [Konsep](https://marketleader.github.io/)
