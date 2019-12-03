@@ -5,6 +5,7 @@ __TOC__
 * [[Google Tag Manager|https://developers.google.com/tag-manager/]]
 * [[Recording user events|https://cloud.google.com/recommendations-ai/docs/record-events]]
 [[<img src=https://user-images.githubusercontent.com/36441664/70076564-a2dfb580-1631-11ea-9adc-9ac064dcc85a.png>|https://tagmanager.google.com/]]
+Sampel:
 ```js
 dataLayer = dataLayer || [];
   dataLayer.push({
