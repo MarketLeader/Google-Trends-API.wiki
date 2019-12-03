@@ -1,11 +1,52 @@
 __TOC__
 
 ==Arsitektur==
-
+===Recommendations AI===
+* [[Google Tag Manager|https://developers.google.com/tag-manager/]]
+* [[Recording user events|https://cloud.google.com/recommendations-ai/docs/record-events]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70076564-a2dfb580-1631-11ea-9adc-9ac064dcc85a.png>|https://tagmanager.google.com/]]
+```js
+dataLayer = dataLayer || [];
+  dataLayer.push({
+    'automl': {
+      'eventType' : 'detail-page-view',
+      'userInfo': {
+        // In most cases the user and visitor id fields can be populated
+        // from a client side JavaScript variable, for example a cookie.
+        // If you set the user and/or visitor id values from the server
+        // populate the `userId` and/or `visitorId` fields here.
+      },
+      'eventDetail': {
+        'recommendationToken': 'recommendation-token'
+        // In most cases the experiment id field is populated from a
+        // client side JavaScript variable as defined by the experiment
+        // manager.
+        // Otherwise if you set the experiment id value from the server
+        // populate the `experimentIds` field here.
+      },
+      'productEventDetail': {
+         'productDetails': [{
+           'id': '123',
+           'originalPrice': 140.00,
+           'displayPrice': 130.00,
+           'currencyCode':'USD'
+          }
+        ]
+      }
+    },
+    // You can use the 'automl' data layer element along with other
+    // data layer elements.
+    'ecommerce': {
+      ...
+    },
+  }];
+```
 
 ==Konfigurasi==
 ==Pengembangan==
-* [[<img src=https://user-images.githubusercontent.com/36441664/70076564-a2dfb580-1631-11ea-9adc-9ac064dcc85a.png>|https://tagmanager.google.com/]]
+
+
+
 
 ==''Referensi''==
 * [[Recommendations AI overview|https://cloud.google.com/recommendations-ai/docs/overview]]
