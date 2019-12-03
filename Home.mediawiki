@@ -6,7 +6,7 @@ __TOC__
 * [[Recording user events|https://cloud.google.com/recommendations-ai/docs/record-events]]
 
 Rekomendasi AI memberikan rekomendasi yang dipersonalisasi yang sesuai dengan selera dan preferensi setiap pelanggan di semua titik kontak Anda dan integrasi dengan [[Google Tag Manager|https://marketingplatform.google.com/about/tag-manager/]], [[Google Shopping|https://www.google.com/shopping]], [[Google Cloud Storage|https://cloud.google.com/storage/]], and [[BigQuery|https://cloud.google.com/bigquery/]].
-
+====Tag Manager====
 [[<img src=https://user-images.githubusercontent.com/36441664/70076564-a2dfb580-1631-11ea-9adc-9ac064dcc85a.png>|https://tagmanager.google.com/]]
 Sampel:
 ```js
