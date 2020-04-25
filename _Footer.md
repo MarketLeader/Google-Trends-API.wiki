@@ -1,6 +1,6 @@
 ## License
 
-This documentation is mapped under [programming](https://github.com/chetabahana/chetabahana.github.io/wiki/Programming#implementasi) and licensed under Apache License, Version 2.0.
+This documentation is mapped under _[Mapping](https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#penelusuran)_ and licensed under Apache License, Version 2.0.
 
 > Copyright (c) 2018 [Chetabahana Project](https://github.com/MarketLeader "Open Source Project - Chetabahana.com")
 > 
