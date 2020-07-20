@@ -1,4 +1,5 @@
 # Google Trend API
+# Google Trend API
 You are on the **[[wiki|Home]]** of our **repo**
 
 [![Chetabahana Project](https://chetabahana.github.io/logo.png?f=1)](https://chetabahana.github.io/)    
@@ -13,8 +14,9 @@ You are on the **[[wiki|Home]]** of our **repo**
 * [Cloud Site API](https://github.com/MarketLeader/Cloud-Site-API/wiki)
 * [Google Ads API](https://github.com/MarketLeader/Google-Ads-API/wiki)
 * [Cloud Tasks API](https://github.com/MarketLeader/Cloud-Tasks-API/wiki)
-* [Google Trend API](https://github.com/MarketLeader/Google-Trends-API/wiki)
+* [Google Trends API](https://github.com/MarketLeader/Google-Trends-API/wiki)
 * [Project Implementasi](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
 ### [[Daftar Isi|https://github.com/chetabahana/chetabahana.github.io/wiki/%23]] ![Chetabahana Project](https://avatars1.githubusercontent.com/u/36441664?f=1&v=3&s=20)
 * [[Beranda|Home]]
+
