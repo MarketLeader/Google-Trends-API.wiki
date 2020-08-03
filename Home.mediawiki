@@ -1,7 +1,7 @@
 __TOC__
 
 ==Arsitektur==
-[[https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Relevansi]]
 
 ===Recommendations AI===
 * [[Google Tag Manager|https://developers.google.com/tag-manager/]]
