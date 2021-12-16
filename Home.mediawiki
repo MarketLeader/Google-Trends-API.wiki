@@ -1,6 +1,9 @@
 __TOC__
 
 ==Arsitektur==
+
+* [[Google Trends API for Python|https://colab.research.google.com/github/Tanu-N-Prabhu/Python/blob/master/Google_Trends_API.ipynb]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Relevansi]]
 
 ===Recommendations AI===
