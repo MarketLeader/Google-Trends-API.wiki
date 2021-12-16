@@ -1,4 +1,4 @@
-# Google Trend API
+# Google Trends API
 You are on the **[[wiki|#]]** of our **repo**
 
 [![Chetabahana Project](https://chetabahana.github.io/logo.png?f=1)](https://chetabahana.github.io/)    
